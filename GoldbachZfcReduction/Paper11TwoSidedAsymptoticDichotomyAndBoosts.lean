@@ -176,7 +176,7 @@ theorem paper11_thm1_5_asymmetric_five_divisible_eight_elevenths_boost
 
 /-- Theorem 1.5(6): Unconditional three-branch real-zero collapse on `X ∈ X_+`: whenever `r * r = -1` in
 `(ZMod X)ˣ`, Branch 2 (real odd character mod `X`) is impossible for every depth `κ : ℝ`. -/
-theorem paper11_thm1_5_triad_463_two_way_collapse_on_xplus
+theorem paper11_thm1_5_real_zero_two_way_collapse_on_xplus
     {X : ℕ} (r : (ZMod X)ˣ) (hsq : r * r = -1)
     {Branch1 Branch3 : Prop}
     (ZeroPred : ((ZMod X)ˣ →* ℤ) → ℝ → Prop)
