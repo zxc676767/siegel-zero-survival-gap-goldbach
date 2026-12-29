@@ -378,8 +378,8 @@ int main() {
     require_true(c_chen_eighth > 0.08476 and c_chen_eighth < 0.08477, "c_Chen(1/8) mismatch");
 
     double alpha_star = (3.0 * PI) / (8.0 * (PI + 2.0));
-    double kappa_49A = (9.0 / 32.0) * std::log(3.0) - 3.0 / (4.0 * PI);
-    double gain_unshackled = alpha_star / kappa_49A;
+    double kappa_sh = (9.0 / 32.0) * std::log(3.0) - 3.0 / (4.0 * PI);
+    double gain_unshackled = alpha_star / kappa_sh;
     double ford_kappa = (1.0 + std::log(std::log(2.0))) / std::log(2.0);
     double sigma_crit = ford_kappa / (2.0 * (1.0 + ford_kappa));
     double gain_wedge = 0.65 / sigma_crit;
@@ -392,8 +392,8 @@ int main() {
         c_chen_eighth, c_chen_eighth / 3.0);
     std::printf("  Ross-Chen gamma=1/10: c_Chen=0.344759 | (1/3)*c_Chen=0.114920 (>=0.057 B_X) | C_P2<=1520*eta | Trap<=54*e^(eta/48)*eta*B_X\n");
     std::printf("  X_+ Major-Arc Floor: >= 2/3 (0.666667) | 5|X Asymmetric Boost: >= 8/11 (0.727273), 4/5 (0.800000) on K>=5\n");
-    std::printf("  Unshackled Smooth Exponent: alpha_*=%.6f vs kappa_49A=%.6f (Gain=%.4fx) | Signed Wedge sigma_crit=%.6f (Gain=%.4fx)\n",
-        alpha_star, kappa_49A, gain_unshackled, sigma_crit, gain_wedge);
+    std::printf("  Unshackled Smooth Exponent: alpha_*=%.6f vs kappa_sh=%.6f (Gain=%.4fx) | Signed Wedge sigma_crit=%.6f (Gain=%.4fx)\n",
+        alpha_star, kappa_sh, gain_unshackled, sigma_crit, gain_wedge);
 
     // Sieve primes up to 60000 for empirical finite-X Goldbach sign-cell verification
     const int MAXP = 60000;

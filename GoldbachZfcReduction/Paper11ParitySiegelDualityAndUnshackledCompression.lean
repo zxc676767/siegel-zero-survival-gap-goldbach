@@ -206,7 +206,7 @@ theorem paper11_thm1_6_unshackled_alpha_star_rational_enclosure
   exact ⟨hα_lo, hα_hi, by linarith, by linarith⟩
 
 /-- Theorem 1.6(12): Certified `> 3.26x` exponent gain of the unshackled smooth weight `α_*`
-over the shackled `κ_49A = (9/32)*log 3 - 3/(4*π) ∈ (0.070251, 0.070253)` exponent, together
+over the shackled `κ_sh = (9/32)*log 3 - 3/(4*π) ∈ (0.070251, 0.070253)` exponent, together
 with `h_* = 3 * ℓ` decay rate `> 2.42`. -/
 theorem paper11_thm1_6_unshackled_326x_exponent_gain_over_shackled
     (π_val log3_val : ℝ)
@@ -215,10 +215,10 @@ theorem paper11_thm1_6_unshackled_326x_exponent_gain_over_shackled
     (hl3_lo : (1098612 / 1000000 : ℝ) < log3_val)
     (hl3_hi : log3_val < (1098613 / 1000000 : ℝ)) :
     let α_star := (3 * π_val) / (8 * (π_val + 2))
-    let κ_49A := (9 / 32 : ℝ) * log3_val - 3 / (4 * π_val)
-    (70251 / 1000000 : ℝ) < κ_49A ∧
-    κ_49A < (70253 / 1000000 : ℝ) ∧
-    (326 / 100 : ℝ) * κ_49A < α_star ∧
+    let κ_sh := (9 / 32 : ℝ) * log3_val - 3 / (4 * π_val)
+    (70251 / 1000000 : ℝ) < κ_sh ∧
+    κ_sh < (70253 / 1000000 : ℝ) ∧
+    (326 / 100 : ℝ) * κ_sh < α_star ∧
     (242 / 100 : ℝ) < 3 * log3_val - (12 / π_val) * α_star := by
   dsimp only
   obtain ⟨hα_lo, _, _, _⟩ :=
